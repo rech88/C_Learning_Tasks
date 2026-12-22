@@ -1,9 +1,10 @@
 #include <stdio.h>
 #include <assert.h>
 #include <stdlib.h>
+
 #include "find_matches.h"
 
-void test_find_maches() {
+int main() {
     int a[5] = {1, 2, 3, 4, 5};
     int b[7] = {7, 2, 3, 5, 6, 8, 0};
     int c[] = {1, 4};
@@ -15,10 +16,6 @@ void test_find_maches() {
     assert(res.q == 2);
 
     free(res.matches);
-}
-
-int main() {
-    test_find_maches();
 
     printf("All tests completed!");
 

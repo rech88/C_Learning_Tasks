@@ -1,5 +1,6 @@
-#include "find_matches.h"
 #include <stdlib.h>
+
+#include "find_matches.h"
 
 int cmp_int(const void* a, const void* b) {
     int x = *(int*)a;
