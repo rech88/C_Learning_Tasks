@@ -1,4 +1,5 @@
 #include <stdio.h>
+
 #include "find_closest.h"
 
 int main() {

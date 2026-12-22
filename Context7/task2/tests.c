@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <assert.h>
+
 #include "max_in_arr.h"
 
 void test_max_in_arr() {
@@ -15,6 +16,7 @@ void test_invalid_max_in_arr() {
 
 int main() {
     test_max_in_arr();
+    test_invalid_max_in_arr();
 
     printf("All tests completed!");
 

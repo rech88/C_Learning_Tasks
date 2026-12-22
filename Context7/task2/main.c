@@ -1,4 +1,5 @@
 #include <stdio.h>
+
 #include "max_in_arr.h"
 
 int main() {

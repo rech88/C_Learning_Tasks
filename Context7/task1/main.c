@@ -3,14 +3,14 @@
 
 /**
  * Структура описывает узел
+ * @param id номер в исходном файле
  * @param key ключ
  * @param value значение (строка до 7 символов)
- * @param id номер в исходном файле
  */
 typedef struct Node {
+    int id;
     int key;
     char value[7]; 
-    int id;
 } Node;
 
 int cmp_node(const void* a, const void* b) {
@@ -41,7 +41,7 @@ int main() {
         record[i].id = i;
     }
 
-    qsort(&record, 7, sizeof(Node), cmp_node);
+    qsort(&record, n, sizeof(Node), cmp_node);
     
     for (int i = 0; i < n; i++) {
         printf("%d %s\n", record[i].key, record[i].value);
