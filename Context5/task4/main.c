@@ -11,7 +11,7 @@ int main() {
 
     char ch;
     for (int i = 0; i < n; i++) {
-        scanf(" %c", &ch); //Почему без пробела перед %с не работает?
+        scanf(" %c", &ch);
 
         if (('0' <= ch) && (ch <= '9')) {
             put_op(&operands, ch-'0');
@@ -23,7 +23,7 @@ int main() {
         }
         
         else {
-            printf("Incorect input");
+            printf("Incorrect input");
             return 1;
         }
     }

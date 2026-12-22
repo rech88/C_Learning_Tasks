@@ -1,7 +1,7 @@
 run:
-	gcc main.c operands.c -o main_app.exe
-	./main_app.exe
+	gcc -g main.c operands.c -o main_app
+	./main_app
 
 test:
-	gcc tests.c operands.c -o test_app.exe
-	./test_app.exe
+	gcc -g tests.c operands.c -o test_app
+	./test_app

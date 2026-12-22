@@ -1,4 +1,5 @@
 #include "answers.h"
+
 #define N 100000
 
 void add_answer(int * answers, int i, int time, int m) {
