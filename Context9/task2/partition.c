@@ -1,5 +1,6 @@
-#include "partition.h"
 #include <stdlib.h>
+
+#include "partition.h"
 
 int partition (int *a , int n , int pivot ) {
     int p_count = 0;

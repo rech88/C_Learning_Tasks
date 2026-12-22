@@ -1,4 +1,5 @@
 #include <stdlib.h>
+
 #include "sum_mins.h"
 
 int cmp_int(const void * a, const void * b) {

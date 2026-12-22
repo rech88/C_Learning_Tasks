@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+
 #include "merge.h"
 
 int main() {
@@ -17,10 +18,6 @@ int main() {
     fclose(in);
 
     merge(a, n, b, m, res);
-
-    // for (int i = 0; i < m+n; i++) {
-    //     printf("%d ", res[i]);
-    // }
 
     FILE* out = fopen("output.txt", "wb");
     fwrite(res, sizeof(int), n+m, out);
